@@ -1,0 +1,22 @@
+<?php /** @var \Nbg\OrderComment\Block\Adminhtml\Order\View\Comment $block */ ?>
+<?php $comment = trim($block->getOrderComment()); ?>
+<?php if ($comment !== ''): ?>
+    <section class="admin__page-section">
+        <div class="admin__page-section-title">
+            <span class="title"><?= $block->escapeHtml(__('New Order Comment')) ?></span>
+        </div>
+        <div class="admin__page-section-content">
+            <p><?= nl2br($block->escapeHtml($comment)) ?></p>
+        </div>
+    </section>
+<?php else: ?>
+    <section class="admin__page-section">
+        <div class="admin__page-section-title">
+            <span class="title"><?= $block->escapeHtml(__('New Order Comment')) ?></span>
+        </div>
+        <div class="admin__page-section-content">
+            <p><em><?= $block->escapeHtml(__('No comment provided.')) ?></em></p>
+        </div>
+    </section>
+<?php endif; ?>
+

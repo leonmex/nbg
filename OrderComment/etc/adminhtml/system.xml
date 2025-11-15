@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<config xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="urn:magento:module:Magento_Config:etc/system_file.xsd">
+    <system>
+        <tab id="nbg" translate="label" sortOrder="1000">
+            <label>Nbg</label>
+        </tab>
+        <section id="nbg" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+            <label>Nbg</label>
+            <tab>nbg</tab>
+            <resource>Nbg_OrderComment::config</resource>
+            <group id="order_comment" translate="label" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                <label>Order Comment</label>
+                <field id="enabled" translate="label" type="select" sortOrder="10" showInDefault="1" showInWebsite="1" showInStore="1">
+                    <label>Enable</label>
+                    <source_model>Magento\Config\Model\Config\Source\Yesno</source_model>
+                    <config_path>nbg/order_comment/enabled</config_path>
+                </field>
+            </group>
+        </section>
+    </system>
+</config>
